@@ -91,3 +91,7 @@ No license file is present. Add one before inviting reuse.
 ## Shared visual authority
 
 Every HTML page loads exactly one stylesheet, `training.css`. It owns the shared palette, sans-serif type, spacing, navigation, controls and responsive components. No inline presentation, page-specific stylesheet or CSS import is used. The canonical direction is the Loptr Lab Design Bible in `Loptr-Lab/veiled-dominion-engine/docs/design/DESIGN_BIBLE.md`: near-black/grey surfaces, gold for links and labels rather than fills, with raised muted-text contrast. All pages use the same header, footer and theme controller.
+
+## December transformation studies
+
+[PIXIE character-kit transformation studies — both edited review videos, prompt/results log and credit ledger](PIXIE-transformation-study-2026-12-15.md). These screen-recorded concept proofs are not final masters, approved new canon, or evidence of a completed rig. The latest slower swoosh-led motion direction remains proposed.
