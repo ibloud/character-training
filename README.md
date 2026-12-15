@@ -36,7 +36,7 @@ The philosophy graduate student's historical-game reconstruction is a **proposed
 | `approved-book-club.jpg` | Approved portrait. Sets shared facial identity, skin tone, textured curls and style. The graduate-student role is on the left, PIXIE on the right; the approved image remains a visual reference, not proof of revised canon. |
 | `pixie-turnaround.jpg` | Proposed construction reference (teal and gold jacket, mint circuitry). |
 | `grad-student-turnaround.jpg` | Proposed construction reference (plum and black velvet, lace collar, brass fastenings). |
-| `pixie-outrider.jpg` | Outrider costume image for PIXIE. |
+| `pixie-outrider.jpg` | Legacy filename for the Outrider jacket reference. The jacket is worn by the graduate student, Violet or Death’s Daughter, not PIXIE. |
 | `pixie-sigil.jpg` | PIXIE sigil image. |
 
 Use the approved portrait for identity and the matching individual sheet for costume and proportions. Do not feed the paired portrait or a multi-person sheet into single-image 3D generation.
