@@ -95,3 +95,7 @@ Every HTML page loads exactly one stylesheet, `training.css`. It owns the shared
 ## December transformation studies
 
 [PIXIE character-kit transformation studies — both edited review videos, prompt/results log and credit ledger](PIXIE-transformation-study-2026-12-15.md). These screen-recorded concept proofs are not final masters, approved new canon, or evidence of a completed rig. The latest slower swoosh-led motion direction remains proposed.
+
+## One character-kit destination
+
+[Meet PIXIE · Character Kit](https://pixie.loptrlab.com/pixie-character.html) in Loptr-Lab/pixie-ecosystem-guide owns the public character reference and HTML/Markdown/JSON kit. This repository preserves production exercises and evidence; it is not a second kit. Both motion studies are connected through the existing kit correction in pixie-ecosystem-guide PR #30. No duplicate site, runtime or character canon is introduced.
