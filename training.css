@@ -92,7 +92,7 @@ details:last-child{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-size:16px;padding:5px 0;min-height:40px}
 details[open]>summary{color:var(--the-light);margin-bottom:20px}
 .longread{font-size:16px;max-width:100%}
-.longread>p{max-width:78ch}
+
 .longread h3{font-size:26px;margin-top:35px}
 .table-scroll{overflow:auto;max-width:100%;margin-block:24px}
 table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
@@ -173,7 +173,7 @@ footer{flex-direction:column;gap:10px}
 .selected-grid p{font-size:14px;line-height:1.65}
 .asset-pending{color:var(--the-light);font-size:12px!important}
 .portfolio-scope{padding:28px 0 44px}
-.portfolio-scope>p:not(.eyebrow){max-width:90ch;font-size:16px}
+.portfolio-scope>p:not(.eyebrow){font-size:16px}
 .resources{display:grid;grid-template-columns:1.1fr 1fr;gap:80px}
 .resources>div>p{max-width:60ch}
 .resource-notes{padding-top:10px}
@@ -203,7 +203,7 @@ footer{flex-direction:column;gap:10px}
 .resources .hero-actions{margin-bottom:10px}}
 /* Shared document, navigation and resource components. */
 .site-main{padding:0;margin:0;width:100%;max-width:none}
-.document-body{padding-block:2.75rem 3rem}.document-body>h1{max-width:28ch}.document-body>p,.document-body>ul,.document-body>ol{max-width:76ch}.document-body h2{margin-top:2.5rem}.document-body h3{margin-top:1.75rem}.document-body details{max-width:100%}
+.document-body{padding-block:2.75rem 3rem}.document-body>h1{max-width:28ch}.document-body h2{margin-top:2.5rem}.document-body h3{margin-top:1.75rem}.document-body details{max-width:100%}
 .table-wrap{overflow:auto;max-width:100%;margin-block:1.5rem}.table-wrap table{min-width:640px}.table-wrap:focus-visible{outline-offset:2px}
 .section-intro{padding-block:3.5rem 2.5rem}.section-outro{padding-bottom:3.75rem;border-bottom:1px solid var(--line)}.section-standard{padding-block:3.75rem;border-bottom:1px solid var(--line)}
 .note-spaced{margin-top:1.75rem}.subsection-heading{font-size:1.5rem;margin-top:2rem}.media-output{width:100%;height:auto}
