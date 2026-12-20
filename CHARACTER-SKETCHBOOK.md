@@ -53,7 +53,15 @@ Score **scene fit, editability, handoff and amount of rework**: 0 = fails, 1 = n
 
 **Turn in one self-contained character kit, not a separate survey.** Put the answers in the character’s own submission sheet as `Character-Name-kit.md`, a readable PDF, or an accessible HTML file. Include or link only the supporting material you have permission to share. A complete concept kit is a valid finish line; it is not a claim that a 3D character is production-ready.
 
-### Required for both routes
+### Existing character: submit the gap, not the baseline
+
+Before drawing, open the assigned character kit and identify its revision. **Treat approved identity, story relationships, era boundaries, and existing sheets as supplied inputs. Link them; do not re-answer, replace, redraw, or re-approve them.** Pick one named missing or unresolved item and submit the new work for that item only. If the brief is unclear, flag the conflict before making art.
+
+For each existing-character assignment, submit: **(1)** baseline link/revision and named gap; **(2)** the new sheet, evidence, or approved format equivalent; **(3)** a test result or a labeled not-yet-run test with acceptance criteria; **(4)** what changed, what stays untouched, and the next decision or owner; **(5)** rights and credits for new or changed materials only, plus a cost comparison only if the assignment involves new spending or a marketplace asset. A proposed canon change goes to the owner as a separate decision, not into the assignment by default.
+
+**PIXIE example:** Do not remake the approved paired portrait, redraw an existing turnaround, or invent a new form. If assigned the missing expression sheet, use the approved likeness and the existing pencil scene. Submit a small acting study for three beats: reading the record, discovering the gap, and waiting for the Grad Student’s choice. Ask a cold reader whether they can tell who decides without hearing the dialogue. A text or pencil test is valid for a concept assignment. It does not approve casting, a physical model, or a rig.
+
+### New character: supply the baseline
 
 1. **Character sketchpad.** Name, aliases, story/version, origin and sources, role, what the character wants in one scene, ability or leverage, limit, foil and defining choice. State relationship types, continuity guardrails and what is still unknown.
 2. **Design and performance evidence.** One labeled reference sheet or text equivalent and one rough sequence showing setup, action and consequence. For each reference, say who made it and mark it approved, concept, or missing. An annotated pencil or text mock-up is accepted; a rendered model is not required.
@@ -67,4 +75,4 @@ Include a permitted model/rig or a permitted review link, exact app/engine and v
 
 ### Reviewer acceptance
 
-A complete submission lets a reviewer independently identify **who the character is, what they do, what was actually tested, what comes next, and which materials they may use**. Return one actionable note and the relevant status: **complete concept kit**, **revision needed**, or **production claim not yet verified**. Assess reasoning, evidence and handoff clarity, not spending or render polish. No public post, identifiable tester details, or purchase is required. No submission portal is introduced by this exercise.
+For a new character, a complete submission explains **who the character is, what they do, what was tested, what comes next, and which materials may be used**. For an existing character, the reviewer should be able to open the baseline and immediately see **which gap was assigned, what new evidence closes it, and what remains open**. Return one actionable note and the relevant status: **complete concept kit**, **revision needed**, or **production claim not yet verified**. Assess reasoning, evidence and handoff clarity, not spending or render polish. No public post, identifiable tester details, or purchase is required. No submission portal is introduced by this exercise.
