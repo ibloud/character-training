@@ -49,4 +49,22 @@ Score **scene fit, editability, handoff and amount of rework**: 0 = fails, 1 = n
 
 **Illustrative estimate, not vendor quotes:** A $35 character with three hours of adaptation and two of QA at $35/hour costs $210 before any taxes/add-ons. An $85 asset with one adaptation hour and the same two QA hours costs $190. An existing approved sketch staged in two hours plus two QA hours costs $140, but is comparable only if a storyboard is the deliverable; it is not a working rig. If the $85 asset’s controls or license cannot be verified, the decision is **hold**, not buy.
 
-**Turn in:** One filled page, one sketch or text shot list, one cost comparison, and one sentence about what would change your decision. A mentor assesses the reasoning and evidence, not what you spent or how polished the render looks.
+## 5. Submit a finished character kit
+
+**Turn in one self-contained character kit, not a separate survey.** Put the answers in the character’s own submission sheet as `Character-Name-kit.md`, a readable PDF, or an accessible HTML file. Include or link only the supporting material you have permission to share. A complete concept kit is a valid finish line; it is not a claim that a 3D character is production-ready.
+
+### Required for both routes
+
+1. **Character sketchpad.** Name, aliases, story/version, origin and sources, role, what the character wants in one scene, ability or leverage, limit, foil and defining choice. State relationship types, continuity guardrails and what is still unknown.
+2. **Design and performance evidence.** One labeled reference sheet or text equivalent and one rough sequence showing setup, action and consequence. For each reference, say who made it and mark it approved, concept, or missing. An annotated pencil or text mock-up is accepted; a rendered model is not required.
+3. **Playtest and next work.** Name the scene, test question, device/input, observation, and one resulting change. For the example: can a reader tell who chose and what remained uncertain, without sound? If no test has run, mark **not tested**, give the test someone else can run, and state what result would count as a pass. Keep physical-device and native assistive-tech acceptance separate from code checks.
+4. **Production decision and cost.** State the selected route, the target deliverable, tools/file formats, what still needs doing, and the ready-to-use cost estimate with assumptions. For marketplace assets, compare build and buy, separate listing claims from hands-on results, and state buy, hold, build, or pass.
+5. **Credits and rights.** List every included or referenced asset with creator or rights holder, exact source, license or permission, attribution, intended use and restrictions. Disclose AI assistance where used. Keep review, modification, team handoff, public/commercial use and standalone redistribution separate. If a right or identity approval is unverified, mark **hold** and omit the restricted source from the submission. Link to the listing or use an original placeholder instead; do not upload purchased source files to a public repository.
+
+### Only if you claim a model or rig is ready
+
+Include a permitted model/rig or a permitted review link, exact app/engine and version, one reproducible import-and-motion check, the result on the target device or environment, and known defects. A still, animatic, or screen recording alone does not demonstrate that a rig works. Do not turn a proposed test into a pass.
+
+### Reviewer acceptance
+
+A complete submission lets a reviewer independently identify **who the character is, what they do, what was actually tested, what comes next, and which materials they may use**. Return one actionable note and the relevant status: **complete concept kit**, **revision needed**, or **production claim not yet verified**. Assess reasoning, evidence and handoff clarity, not spending or render polish. No public post, identifiable tester details, or purchase is required. No submission portal is introduced by this exercise.
