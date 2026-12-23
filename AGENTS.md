@@ -23,3 +23,9 @@ Applies to all changes in this repository. Preserve existing owner decisions and
 ## Current status boundary (15 November 2026)
 
 The character portfolio and producer package were approved and pushed to GitHub `main`. Vercel was also configured to deploy automatically from `main`, causing a Vercel production deployment; **that automatic side effect is not an owner's approval of Vercel as the production host**. Do not reverse code or change provider configuration without a separate request. GitHub Pages publication remains to be verified rather than assumed.
+
+## Character authority — owner correction, 15 December 2026
+
+- Read the existing [PIXIE Character Kit](https://github.com/Loptr-Lab/pixie-ecosystem-guide/blob/main/pixie-character.md) and approved source references before advising or generating. Claudia.gallery is a presentation-format example only, not canon.
+- The Outrider jacket belongs to the graduate student, Violet or Death’s Daughter, not PIXIE. A legacy filename does not establish costume ownership. PIXIE herself becomes the motorcycle; keep far-future nanobots separate from earlier eras.
+- Do not transfer costumes, eye conventions or abilities between characters. Check prior assignments and approval status; ask the owner about unresolved creative decisions before spending credits. Preserve approved assets, and do not restart or expand existing work.
